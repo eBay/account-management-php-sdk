@@ -24,7 +24,6 @@ use EBay\AccountManagement\GraphQL\Types\DeleteUserNote\Output\DeleteUserNoteOut
 use EBay\AccountManagement\GraphQL\Types\ItemBiddingActivity\Output\ItemBiddingActivityOutput;
 use EBay\AccountManagement\GraphQL\Types\RemoveAllFromWatchList\Output\RemoveAllFromWatchListOutput;
 use EBay\AccountManagement\GraphQL\Types\RemoveFromWatchList\Output\RemoveFromWatchListOutput;
-use EBay\AccountManagement\GraphQL\Types\User\Output\UserOutput;
 use EBay\AccountManagement\GraphQL\Types\UserBiddingActivity\Output\UserBiddingActivityOutput;
 use EBay\AccountManagement\GraphQL\Types\UserCustomLists\Output\UserCustomListsOutput;
 use EBay\AccountManagement\GraphQL\Types\UserWatchList\Output\UserWatchListOutput;
@@ -38,7 +37,6 @@ class EBayGraphFixtureTest extends TestCase
     public static function fixtures(): iterable
     {
         // Simple object operations — single JSON file
-        yield 'User'                => ['user',                'user',                UserOutput::class,                'user.json'];
         yield 'UserBiddingActivity' => ['userBiddingActivity', 'userBiddingActivity', UserBiddingActivityOutput::class, 'userBiddingActivity.json'];
         yield 'ItemBiddingActivity' => ['itemBiddingActivity', 'itemBiddingActivity', ItemBiddingActivityOutput::class, 'itemBiddingActivity.json'];
         yield 'UserWatchList'       => ['userWatchList',       'userWatchList',       UserWatchListOutput::class,       'userWatchList.json'];

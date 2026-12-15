@@ -59,7 +59,7 @@ class EBayGraphInputFixtureTest extends TestCase
     {
         $fixture = json_decode(file_get_contents(self::$fixturesDir . '/itemBiddingActivity.json'), true);
 
-        $instance = ItemBiddingActivityInput::fromArray($fixture);
+        $instance = ItemBiddingActivityInput::fromArray($fixture['input']);
 
         $this->assertNotNull($instance);
         $this->assertSame('mock-id', $instance->itemId);
