@@ -1,9 +1,0 @@
-{
-  "deleteUserNote": {
-    "__typename": "DeleteUserNoteSuccess",
-    "userNote": {
-      "note": "Hello World",
-      "orderLineItemId": "bc01ee55-f054-476c-b037-9af3e6c48076"
-    }
-  }
-}
