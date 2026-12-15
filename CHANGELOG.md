@@ -1,5 +1,24 @@
 # ChangeLog
 
+## 0.4.0 (12/15/2026)
+
+### Breaking changes
+
+- Removed the `user` operation from `EBayGraphClient`. It moved to the Other APIs SDK as `OtherApisClient->graphQL->user()`.
+- `itemBiddingActivity()` takes each bid history pagination variable as its own parameter: `$activeBidHistoryRecordsPaginationInput`, `$cancelledBidHistoryRecordsPaginationInput` and `$retractedBidHistoryRecordsPaginationInput`. They are no longer properties of `ItemBiddingActivityInput`, and `ItemBiddingActivityInput::toVariables()` is removed.
+- GraphQL input classes' `fromArray()` no longer unwraps data nested under an `input` key. Pass the input object's fields directly.
+
+- The following operations were removed from `EBayGraphClient`:
+  - `user`
+- The following operations changed signature on `EBayGraphClient`:
+| Operation | Previous signature | New signature |
+| --- | --- | --- |
+| `itemBiddingActivity` | `itemBiddingActivity(ItemBiddingActivityInput input, ?string accessToken, ?RequestOptions requestOptions)` | `itemBiddingActivity(ItemBiddingActivityInput input, ?\EBay\AccountManagement\GraphQL\Types\ItemBiddingActivity\Input\PageInfoInput activeBidHistoryRecordsPaginationInput, ?\EBay\AccountManagement\GraphQL\Types\ItemBiddingActivity\Input\PageInfoInput cancelledBidHistoryRecordsPaginationInput, ?\EBay\AccountManagement\GraphQL\Types\ItemBiddingActivity\Input\PageInfoInput retractedBidHistoryRecordsPaginationInput, ?string accessToken, ?RequestOptions requestOptions)` |
+
+### Fixed
+
+- GraphQL fields typed as an interface now decode as the concrete class named by `__typename`. `BidRecord::$bidMetadata` is an `ActiveBidMetadata`, `CancelledBidMetadata` or `RetractedBidMetadata` instead of always the base `BidMetadata`. Data without `__typename`, or with a type the SDK does not know, still decodes as the base class.
+
 ## 0.3.1 (12/11/2026)
 
 ### Security

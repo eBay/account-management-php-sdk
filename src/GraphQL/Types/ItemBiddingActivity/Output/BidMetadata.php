@@ -25,10 +25,15 @@ readonly class BidMetadata
     ) {}
 
     /** @param array<string, mixed> $data */
-    public static function fromArray(array $data): self
+    public static function fromArray(array $data): self|ActiveBidMetadata|CancelledBidMetadata|RetractedBidMetadata
     {
-        return new self(
-            placedAt: $data['placedAt'] ?? null,
-        );
+        return match ($data['__typename'] ?? null) {
+            'ActiveBidMetadata' => ActiveBidMetadata::fromArray($data),
+            'CancelledBidMetadata' => CancelledBidMetadata::fromArray($data),
+            'RetractedBidMetadata' => RetractedBidMetadata::fromArray($data),
+            default => new self(
+                placedAt: $data['placedAt'] ?? null,
+            ),
+        };
     }
 }
