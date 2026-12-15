@@ -1,9 +1,0 @@
-{
-  "createOrReplaceUserNote": {
-    "__typename": "CreateOrReplaceUserNoteSuccess",
-    "userNote": {
-      "note": "Hello World",
-      "orderLineItemId": "14600e29-686d-49c8-9d3e-06d860e5a400"
-    }
-  }
-}

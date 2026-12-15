@@ -1,6 +1,0 @@
-{
-  "removeAllFromWatchList": {
-    "__typename": "RemoveAllFromWatchListSuccess",
-    "numberOfItemsUnwatched": -28
-  }
-}
