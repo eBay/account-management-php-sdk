@@ -28,9 +28,6 @@ readonly class RemoveFromWatchListInput
     /** @param array<string, mixed> $data */
     public static function fromArray(array $data): self
     {
-        if (isset($data['input']) && is_array($data['input'])) {
-            $data = array_merge($data['input'], $data);
-        }
         return new self(
             itemsToRemove: array_map(fn($item) => WatchListEntryToRemove::fromArray($item), $data['itemsToRemove']),
         );

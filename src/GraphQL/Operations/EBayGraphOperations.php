@@ -56,12 +56,6 @@ final class EBayGraphOperations
             ?: throw new \RuntimeException('Failed to read bundled GraphQL file: removeFromWatchList.graphql');
     }
 
-    public static function USER(): string
-    {
-        return file_get_contents(__DIR__ . '/user.graphql')
-            ?: throw new \RuntimeException('Failed to read bundled GraphQL file: user.graphql');
-    }
-
     public static function USER_BIDDING_ACTIVITY(): string
     {
         return file_get_contents(__DIR__ . '/userBiddingActivity.graphql')

@@ -31,7 +31,6 @@ use EBay\AccountManagement\GraphQL\Types\ItemBiddingActivity\Output\ItemBiddingA
 use EBay\AccountManagement\GraphQL\Types\RemoveAllFromWatchList\Output\RemoveAllFromWatchListOutput;
 use EBay\AccountManagement\GraphQL\Types\RemoveFromWatchList\Input\RemoveFromWatchListInput;
 use EBay\AccountManagement\GraphQL\Types\RemoveFromWatchList\Output\RemoveFromWatchListOutput;
-use EBay\AccountManagement\GraphQL\Types\User\Output\UserOutput;
 use EBay\AccountManagement\GraphQL\Types\UserBiddingActivity\Input\UserBiddingActivityInput;
 use EBay\AccountManagement\GraphQL\Types\UserBiddingActivity\Output\UserBiddingActivityOutput;
 use EBay\AccountManagement\GraphQL\Types\UserCustomLists\Input\UserCustomListsInput;
@@ -47,7 +46,9 @@ final class EBayGraphClient
     {
         $data = $this->dynamic->execute(
             EBayGraphOperations::ADD_TO_WATCH_LIST(),
-            ['input' => (object)$input->toArray()],
+            [
+                'input' => (object)$input->toArray(),
+            ],
             $accessToken,
             $requestOptions
         );
@@ -58,7 +59,12 @@ final class EBayGraphClient
     {
         $data = $this->dynamic->execute(
             EBayGraphOperations::CREATE_OR_REPLACE_USER_NOTE(),
-            $input !== null ? ['input' => (object)$input->toArray()] : [],
+            array_filter(
+                [
+                    'input' => $input !== null ? (object)$input->toArray() : null,
+                ],
+                static fn($value) => $value !== null,
+            ),
             $accessToken,
             $requestOptions
         );
@@ -69,18 +75,31 @@ final class EBayGraphClient
     {
         $data = $this->dynamic->execute(
             EBayGraphOperations::DELETE_USER_NOTE(),
-            $input !== null ? ['input' => (object)$input->toArray()] : [],
+            array_filter(
+                [
+                    'input' => $input !== null ? (object)$input->toArray() : null,
+                ],
+                static fn($value) => $value !== null,
+            ),
             $accessToken,
             $requestOptions
         );
         return DeleteUserNoteOutput::fromArray($data['deleteUserNote'] ?? []);
     }
 
-    public function itemBiddingActivity(ItemBiddingActivityInput $input, ?string $accessToken = null, ?RequestOptions $requestOptions = null): ItemBiddingActivityOutput
+    public function itemBiddingActivity(ItemBiddingActivityInput $input, ?\EBay\AccountManagement\GraphQL\Types\ItemBiddingActivity\Input\PageInfoInput $activeBidHistoryRecordsPaginationInput = null, ?\EBay\AccountManagement\GraphQL\Types\ItemBiddingActivity\Input\PageInfoInput $cancelledBidHistoryRecordsPaginationInput = null, ?\EBay\AccountManagement\GraphQL\Types\ItemBiddingActivity\Input\PageInfoInput $retractedBidHistoryRecordsPaginationInput = null, ?string $accessToken = null, ?RequestOptions $requestOptions = null): ItemBiddingActivityOutput
     {
         $data = $this->dynamic->execute(
             EBayGraphOperations::ITEM_BIDDING_ACTIVITY(),
-            $input->toVariables(),
+            array_filter(
+                [
+                    'input' => (object)$input->toArray(),
+                    'activeBidHistoryRecords_paginationInput' => $activeBidHistoryRecordsPaginationInput !== null ? (object)$activeBidHistoryRecordsPaginationInput->toArray() : null,
+                    'cancelledBidHistoryRecords_paginationInput' => $cancelledBidHistoryRecordsPaginationInput !== null ? (object)$cancelledBidHistoryRecordsPaginationInput->toArray() : null,
+                    'retractedBidHistoryRecords_paginationInput' => $retractedBidHistoryRecordsPaginationInput !== null ? (object)$retractedBidHistoryRecordsPaginationInput->toArray() : null,
+                ],
+                static fn($value) => $value !== null,
+            ),
             $accessToken,
             $requestOptions
         );
@@ -102,29 +121,22 @@ final class EBayGraphClient
     {
         $data = $this->dynamic->execute(
             EBayGraphOperations::REMOVE_FROM_WATCH_LIST(),
-            ['input' => (object)$input->toArray()],
+            [
+                'input' => (object)$input->toArray(),
+            ],
             $accessToken,
             $requestOptions
         );
         return RemoveFromWatchListOutput::fromArray($data['removeFromWatchList'] ?? []);
     }
 
-    public function user(?string $accessToken = null, ?RequestOptions $requestOptions = null): UserOutput
-    {
-        $data = $this->dynamic->execute(
-            EBayGraphOperations::USER(),
-            [],
-            $accessToken,
-            $requestOptions
-        );
-        return UserOutput::fromArray($data['user'] ?? []);
-    }
-
     public function userBiddingActivity(UserBiddingActivityInput $input, ?string $accessToken = null, ?RequestOptions $requestOptions = null): UserBiddingActivityOutput
     {
         $data = $this->dynamic->execute(
             EBayGraphOperations::USER_BIDDING_ACTIVITY(),
-            ['input' => (object)$input->toArray()],
+            [
+                'input' => (object)$input->toArray(),
+            ],
             $accessToken,
             $requestOptions
         );
@@ -135,7 +147,12 @@ final class EBayGraphClient
     {
         $data = $this->dynamic->execute(
             EBayGraphOperations::USER_CUSTOM_LISTS(),
-            $input !== null ? ['input' => (object)$input->toArray()] : [],
+            array_filter(
+                [
+                    'input' => $input !== null ? (object)$input->toArray() : null,
+                ],
+                static fn($value) => $value !== null,
+            ),
             $accessToken,
             $requestOptions
         );
@@ -146,7 +163,12 @@ final class EBayGraphClient
     {
         $data = $this->dynamic->execute(
             EBayGraphOperations::USER_WATCH_LIST(),
-            $input !== null ? ['input' => (object)$input->toArray()] : [],
+            array_filter(
+                [
+                    'input' => $input !== null ? (object)$input->toArray() : null,
+                ],
+                static fn($value) => $value !== null,
+            ),
             $accessToken,
             $requestOptions
         );

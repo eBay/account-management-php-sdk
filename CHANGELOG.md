@@ -1,5 +1,15 @@
 # ChangeLog
 
+## 0.4.0 (12/15/2026)
+
+**Breaking changes**
+- The following operations were removed from `EBayGraphClient`:
+  - `user`
+- The following operations changed signature on `EBayGraphClient`:
+| Operation | Previous signature | New signature |
+| --- | --- | --- |
+| `itemBiddingActivity` | `itemBiddingActivity(ItemBiddingActivityInput input, ?string accessToken, ?RequestOptions requestOptions)` | `itemBiddingActivity(ItemBiddingActivityInput input, ?\EBay\AccountManagement\GraphQL\Types\ItemBiddingActivity\Input\PageInfoInput activeBidHistoryRecordsPaginationInput, ?\EBay\AccountManagement\GraphQL\Types\ItemBiddingActivity\Input\PageInfoInput cancelledBidHistoryRecordsPaginationInput, ?\EBay\AccountManagement\GraphQL\Types\ItemBiddingActivity\Input\PageInfoInput retractedBidHistoryRecordsPaginationInput, ?string accessToken, ?RequestOptions requestOptions)` |
+
 ## 0.3.1 (12/11/2026)
 
 ### Security

@@ -16,25 +16,19 @@
 
 declare(strict_types=1);
 
-namespace EBay\AccountManagement\GraphQL\Types\User\Output;
+namespace EBay\AccountManagement\GraphQL\Types\ItemBiddingActivity\Output;
 
-readonly class Phone
+readonly class RetractedBidMetadata
 {
     public function __construct(
-        public ?string $dialCode = null,
-        public ?string $countryCode = null,
-        public ?string $phoneNumber = null,
-        public ?string $phoneNumberType = null,
+        public ?string $placedAt = null,
     ) {}
 
     /** @param array<string, mixed> $data */
     public static function fromArray(array $data): self
     {
         return new self(
-            dialCode: $data['dialCode'] ?? null,
-            countryCode: $data['countryCode'] ?? null,
-            phoneNumber: $data['phoneNumber'] ?? null,
-            phoneNumberType: $data['phoneNumberType'] ?? null,
+            placedAt: $data['placedAt'] ?? null,
         );
     }
 }

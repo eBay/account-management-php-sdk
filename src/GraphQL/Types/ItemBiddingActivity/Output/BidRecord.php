@@ -24,7 +24,7 @@ readonly class BidRecord
         public ?ConvertedAmount $bidAmount = null,
         public ?User $bidder = null,
         public ?BuyerBiddingSummary $buyerBiddingSummary = null,
-        public ?BidMetadata $bidMetadata = null,
+        public BidMetadata|ActiveBidMetadata|CancelledBidMetadata|RetractedBidMetadata|null $bidMetadata = null,
     ) {}
 
     /** @param array<string, mixed> $data */
