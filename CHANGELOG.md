@@ -1,5 +1,11 @@
 # ChangeLog
 
+## 0.5.0 (12/16/2026)
+
+### Breaking changes
+
+- `BuyerBiddingSummary::$bidsWithSellerPercentage` (from `itemBiddingActivity`) is now `?int` instead of `?string`. The API returns a whole number, such as `20`.
+
 ## 0.4.0 (12/15/2026)
 
 ### Breaking changes

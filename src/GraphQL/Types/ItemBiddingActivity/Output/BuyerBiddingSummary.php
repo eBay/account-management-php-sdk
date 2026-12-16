@@ -21,7 +21,7 @@ namespace EBay\AccountManagement\GraphQL\Types\ItemBiddingActivity\Output;
 readonly class BuyerBiddingSummary
 {
     public function __construct(
-        public ?string $bidsWithSellerPercentage = null,
+        public ?int $bidsWithSellerPercentage = null,
         /** @var BuyerBidDetailsOnItem[] */
         public array $itemBids = [],
         public ?int $totalBidCount = null,
