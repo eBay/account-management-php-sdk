@@ -18,7 +18,7 @@ namespace EBay\AccountManagement\Generated\Finances\Payout;
 
 use EBay\AccountManagement\Generated\Finances\Models\Error;
 use EBay\AccountManagement\Generated\Finances\Models\Payouts;
-use EBay\AccountManagement\Generated\Finances\Payout\Item\Payout_ItemRequestBuilder;
+use EBay\AccountManagement\Generated\Finances\Payout\Item\WithPayout_ItemRequestBuilder;
 use Exception;
 use Http\Promise\Promise;
 use Microsoft\Kiota\Abstractions\BaseRequestBuilder;
@@ -33,13 +33,13 @@ class PayoutRequestBuilder extends BaseRequestBuilder
 {
     /**
      * Gets an item from the EBay/AccountManagement/Generated/Finances.payout.item collection
-     * @param string $payout_Id This path parameter is used to specify the unique identifier of the payout being retrieved. <br><br>Use the <a href="/develop/api/sell/finances_api#sell-finances_api-payout-getpayouts">getPayouts</a> method to retrieve payout IDs, or check Seller Hub to get the payout ID. 
-     * @return Payout_ItemRequestBuilder
+     * @param string $payout_id This path parameter is used to specify the unique identifier of the payout being retrieved.<br><br>Use the <a href="/develop/api/sell/finances_api#sell-finances_api-payout-getpayouts">getPayouts</a> method to retrieve payout IDs, or check Seller Hub to get the payout ID.
+     * @return WithPayout_ItemRequestBuilder
     */
-    public function byPayout_Id(string $payout_Id): Payout_ItemRequestBuilder {
+    public function byPayout_id(string $payout_id): WithPayout_ItemRequestBuilder {
         $urlTplParams = $this->pathParameters;
-        $urlTplParams['payout_%2Did'] = $payout_Id;
-        return new Payout_ItemRequestBuilder($urlTplParams, $this->requestAdapter);
+        $urlTplParams['payout_id'] = $payout_id;
+        return new WithPayout_ItemRequestBuilder($urlTplParams, $this->requestAdapter);
     }
 
     /**
