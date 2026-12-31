@@ -38,7 +38,7 @@ class SetItemsAwaitingPaymentPreferencesType implements AdditionalDataHolder, Pa
     private ?bool $autoRelist = null;
     
     /**
-     * @var int|null $delayBeforeCancellingCommitment This integer field is included if the seller wishes to set or change the number of business days without payment that must elapse before the line item is cancelled. This is a required field if the optInStatus field is <code>true</code>. </br><b>Note</b>: The supported integer values (representing business days) varies by eBay marketplace.
+     * @var int|null $delayBeforeCancellingCommitment This integer field is included if the seller wishes to set or change the number of business days without payment that must elapse before the line item is cancelled. This is a required field if the optInStatus field is <code>true</code>. </br><b>Note</b>: The supported integer values (representing business days) vary by eBay marketplace.
     */
     private ?int $delayBeforeCancellingCommitment = null;
     
@@ -90,7 +90,7 @@ class SetItemsAwaitingPaymentPreferencesType implements AdditionalDataHolder, Pa
     }
 
     /**
-     * Gets the delayBeforeCancellingCommitment property value. This integer field is included if the seller wishes to set or change the number of business days without payment that must elapse before the line item is cancelled. This is a required field if the optInStatus field is <code>true</code>. </br><b>Note</b>: The supported integer values (representing business days) varies by eBay marketplace.
+     * Gets the delayBeforeCancellingCommitment property value. This integer field is included if the seller wishes to set or change the number of business days without payment that must elapse before the line item is cancelled. This is a required field if the optInStatus field is <code>true</code>. </br><b>Note</b>: The supported integer values (representing business days) vary by eBay marketplace.
      * @return int|null
     */
     public function getDelayBeforeCancellingCommitment(): ?int {
@@ -173,7 +173,7 @@ class SetItemsAwaitingPaymentPreferencesType implements AdditionalDataHolder, Pa
     }
 
     /**
-     * Sets the delayBeforeCancellingCommitment property value. This integer field is included if the seller wishes to set or change the number of business days without payment that must elapse before the line item is cancelled. This is a required field if the optInStatus field is <code>true</code>. </br><b>Note</b>: The supported integer values (representing business days) varies by eBay marketplace.
+     * Sets the delayBeforeCancellingCommitment property value. This integer field is included if the seller wishes to set or change the number of business days without payment that must elapse before the line item is cancelled. This is a required field if the optInStatus field is <code>true</code>. </br><b>Note</b>: The supported integer values (representing business days) vary by eBay marketplace.
      * @param int|null $value Value to set for the delayBeforeCancellingCommitment property.
     */
     public function setDelayBeforeCancellingCommitment(?int $value): void {

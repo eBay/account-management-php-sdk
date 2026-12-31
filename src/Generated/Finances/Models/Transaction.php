@@ -122,7 +122,7 @@ class Transaction implements AdditionalDataHolder, Parsable
     private ?Amount $transactionEbayCollectedTaxAmount = null;
     
     /**
-     * @var string|null $transactionId This field, when combined with the <a href="#response.transactions.transactionType" >transactionType</a> field, provide a unique identifier of the monetary transaction.
+     * @var string|null $transactionId This field, when combined with the <a href="#response.transactions.transactionType" >transactionType</a> field, provides a unique identifier of the monetary transaction.
     */
     private ?string $transactionId = null;
     
@@ -342,7 +342,7 @@ class Transaction implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the transactionId property value. This field, when combined with the <a href="#response.transactions.transactionType" >transactionType</a> field, provide a unique identifier of the monetary transaction.
+     * Gets the transactionId property value. This field, when combined with the <a href="#response.transactions.transactionType" >transactionType</a> field, provides a unique identifier of the monetary transaction.
      * @return string|null
     */
     public function getTransactionId(): ?string {
@@ -556,7 +556,7 @@ class Transaction implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the transactionId property value. This field, when combined with the <a href="#response.transactions.transactionType" >transactionType</a> field, provide a unique identifier of the monetary transaction.
+     * Sets the transactionId property value. This field, when combined with the <a href="#response.transactions.transactionType" >transactionType</a> field, provides a unique identifier of the monetary transaction.
      * @param string|null $value Value to set for the transactionId property.
     */
     public function setTransactionId(?string $value): void {

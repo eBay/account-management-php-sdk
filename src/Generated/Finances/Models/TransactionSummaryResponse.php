@@ -32,7 +32,7 @@ class TransactionSummaryResponse implements AdditionalDataHolder, Parsable
     private ?array $additionalData = null;
     
     /**
-     * @var Amount|null $adjustmentAmount Total adjustment amount for given payee within a specified period.
+     * @var Amount|null $adjustmentAmount Total adjustment amount for a given payee within a specified period.
     */
     private ?Amount $adjustmentAmount = null;
     
@@ -42,12 +42,12 @@ class TransactionSummaryResponse implements AdditionalDataHolder, Parsable
     private ?BookingEntryEnum $adjustmentBookingEntry = null;
     
     /**
-     * @var int|null $adjustmentCount Total adjustment count for given payee within a specified period.
+     * @var int|null $adjustmentCount Total adjustment count for a given payee within a specified period.
     */
     private ?int $adjustmentCount = null;
     
     /**
-     * @var Amount|null $balanceTransferAmount The total balance transfer amount for given payee within the specified period.
+     * @var Amount|null $balanceTransferAmount The total balance transfer amount for a given payee within the specified period.
     */
     private ?Amount $balanceTransferAmount = null;
     
@@ -57,7 +57,7 @@ class TransactionSummaryResponse implements AdditionalDataHolder, Parsable
     private ?BookingEntryEnum $balanceTransferBookingEntry = null;
     
     /**
-     * @var int|null $balanceTransferCount The total balance transfer count for given payee within the specified period.
+     * @var int|null $balanceTransferCount The total balance transfer count for a given payee within the specified period.
     */
     private ?int $balanceTransferCount = null;
     
@@ -92,12 +92,12 @@ class TransactionSummaryResponse implements AdditionalDataHolder, Parsable
     private ?int $disputeCount = null;
     
     /**
-     * @var Amount|null $loanRepaymentAmount The sum of all <code>LOAN_REPAYMENT</code> transactions (i.e., debit and credit,) that match the input criteria.
+     * @var Amount|null $loanRepaymentAmount The sum of all <code>LOAN_REPAYMENT</code> transactions (i.e., debit and credit) that match the input criteria.
     */
     private ?Amount $loanRepaymentAmount = null;
     
     /**
-     * @var BookingEntryEnum|null $loanRepaymentBookingEntry The enumeration value indicates whether the <code>loanRepaymentAmount</code> is a <code>DEBIT</code> against, or a <code>CREDIT</code> to, the sellers's account.
+     * @var BookingEntryEnum|null $loanRepaymentBookingEntry The enumeration value indicates whether the <code>loanRepaymentAmount</code> is a <code>DEBIT</code> against, or a <code>CREDIT</code> to, the seller's account.
     */
     private ?BookingEntryEnum $loanRepaymentBookingEntry = null;
     
@@ -107,7 +107,7 @@ class TransactionSummaryResponse implements AdditionalDataHolder, Parsable
     private ?int $loanRepaymentCount = null;
     
     /**
-     * @var Amount|null $nonSaleChargeAmount The total non-sale charge amount for given payee within a specified period.
+     * @var Amount|null $nonSaleChargeAmount The total non-sale charge amount for a given payee within a specified period.
     */
     private ?Amount $nonSaleChargeAmount = null;
     
@@ -117,7 +117,7 @@ class TransactionSummaryResponse implements AdditionalDataHolder, Parsable
     private ?BookingEntryEnum $nonSaleChargeBookingEntry = null;
     
     /**
-     * @var int|null $nonSaleChargeCount The total non-sale charge count for given payee within a specified period.
+     * @var int|null $nonSaleChargeCount The total non-sale charge count for a given payee within a specified period.
     */
     private ?int $nonSaleChargeCount = null;
     
@@ -236,7 +236,7 @@ class TransactionSummaryResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the adjustmentAmount property value. Total adjustment amount for given payee within a specified period.
+     * Gets the adjustmentAmount property value. Total adjustment amount for a given payee within a specified period.
      * @return Amount|null
     */
     public function getAdjustmentAmount(): ?Amount {
@@ -252,7 +252,7 @@ class TransactionSummaryResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the adjustmentCount property value. Total adjustment count for given payee within a specified period.
+     * Gets the adjustmentCount property value. Total adjustment count for a given payee within a specified period.
      * @return int|null
     */
     public function getAdjustmentCount(): ?int {
@@ -260,7 +260,7 @@ class TransactionSummaryResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the balanceTransferAmount property value. The total balance transfer amount for given payee within the specified period.
+     * Gets the balanceTransferAmount property value. The total balance transfer amount for a given payee within the specified period.
      * @return Amount|null
     */
     public function getBalanceTransferAmount(): ?Amount {
@@ -276,7 +276,7 @@ class TransactionSummaryResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the balanceTransferCount property value. The total balance transfer count for given payee within the specified period.
+     * Gets the balanceTransferCount property value. The total balance transfer count for a given payee within the specified period.
      * @return int|null
     */
     public function getBalanceTransferCount(): ?int {
@@ -378,7 +378,7 @@ class TransactionSummaryResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the loanRepaymentAmount property value. The sum of all <code>LOAN_REPAYMENT</code> transactions (i.e., debit and credit,) that match the input criteria.
+     * Gets the loanRepaymentAmount property value. The sum of all <code>LOAN_REPAYMENT</code> transactions (i.e., debit and credit) that match the input criteria.
      * @return Amount|null
     */
     public function getLoanRepaymentAmount(): ?Amount {
@@ -386,7 +386,7 @@ class TransactionSummaryResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the loanRepaymentBookingEntry property value. The enumeration value indicates whether the <code>loanRepaymentAmount</code> is a <code>DEBIT</code> against, or a <code>CREDIT</code> to, the sellers's account.
+     * Gets the loanRepaymentBookingEntry property value. The enumeration value indicates whether the <code>loanRepaymentAmount</code> is a <code>DEBIT</code> against, or a <code>CREDIT</code> to, the seller's account.
      * @return BookingEntryEnum|null
     */
     public function getLoanRepaymentBookingEntry(): ?BookingEntryEnum {
@@ -402,7 +402,7 @@ class TransactionSummaryResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the nonSaleChargeAmount property value. The total non-sale charge amount for given payee within a specified period.
+     * Gets the nonSaleChargeAmount property value. The total non-sale charge amount for a given payee within a specified period.
      * @return Amount|null
     */
     public function getNonSaleChargeAmount(): ?Amount {
@@ -418,7 +418,7 @@ class TransactionSummaryResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the nonSaleChargeCount property value. The total non-sale charge count for given payee within a specified period.
+     * Gets the nonSaleChargeCount property value. The total non-sale charge count for a given payee within a specified period.
      * @return int|null
     */
     public function getNonSaleChargeCount(): ?int {
@@ -622,7 +622,7 @@ class TransactionSummaryResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the adjustmentAmount property value. Total adjustment amount for given payee within a specified period.
+     * Sets the adjustmentAmount property value. Total adjustment amount for a given payee within a specified period.
      * @param Amount|null $value Value to set for the adjustmentAmount property.
     */
     public function setAdjustmentAmount(?Amount $value): void {
@@ -638,7 +638,7 @@ class TransactionSummaryResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the adjustmentCount property value. Total adjustment count for given payee within a specified period.
+     * Sets the adjustmentCount property value. Total adjustment count for a given payee within a specified period.
      * @param int|null $value Value to set for the adjustmentCount property.
     */
     public function setAdjustmentCount(?int $value): void {
@@ -646,7 +646,7 @@ class TransactionSummaryResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the balanceTransferAmount property value. The total balance transfer amount for given payee within the specified period.
+     * Sets the balanceTransferAmount property value. The total balance transfer amount for a given payee within the specified period.
      * @param Amount|null $value Value to set for the balanceTransferAmount property.
     */
     public function setBalanceTransferAmount(?Amount $value): void {
@@ -662,7 +662,7 @@ class TransactionSummaryResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the balanceTransferCount property value. The total balance transfer count for given payee within the specified period.
+     * Sets the balanceTransferCount property value. The total balance transfer count for a given payee within the specified period.
      * @param int|null $value Value to set for the balanceTransferCount property.
     */
     public function setBalanceTransferCount(?int $value): void {
@@ -718,7 +718,7 @@ class TransactionSummaryResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the loanRepaymentAmount property value. The sum of all <code>LOAN_REPAYMENT</code> transactions (i.e., debit and credit,) that match the input criteria.
+     * Sets the loanRepaymentAmount property value. The sum of all <code>LOAN_REPAYMENT</code> transactions (i.e., debit and credit) that match the input criteria.
      * @param Amount|null $value Value to set for the loanRepaymentAmount property.
     */
     public function setLoanRepaymentAmount(?Amount $value): void {
@@ -726,7 +726,7 @@ class TransactionSummaryResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the loanRepaymentBookingEntry property value. The enumeration value indicates whether the <code>loanRepaymentAmount</code> is a <code>DEBIT</code> against, or a <code>CREDIT</code> to, the sellers's account.
+     * Sets the loanRepaymentBookingEntry property value. The enumeration value indicates whether the <code>loanRepaymentAmount</code> is a <code>DEBIT</code> against, or a <code>CREDIT</code> to, the seller's account.
      * @param BookingEntryEnum|null $value Value to set for the loanRepaymentBookingEntry property.
     */
     public function setLoanRepaymentBookingEntry(?BookingEntryEnum $value): void {
@@ -742,7 +742,7 @@ class TransactionSummaryResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the nonSaleChargeAmount property value. The total non-sale charge amount for given payee within a specified period.
+     * Sets the nonSaleChargeAmount property value. The total non-sale charge amount for a given payee within a specified period.
      * @param Amount|null $value Value to set for the nonSaleChargeAmount property.
     */
     public function setNonSaleChargeAmount(?Amount $value): void {
@@ -758,7 +758,7 @@ class TransactionSummaryResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the nonSaleChargeCount property value. The total non-sale charge count for given payee within a specified period.
+     * Sets the nonSaleChargeCount property value. The total non-sale charge count for a given payee within a specified period.
      * @param int|null $value Value to set for the nonSaleChargeCount property.
     */
     public function setNonSaleChargeCount(?int $value): void {

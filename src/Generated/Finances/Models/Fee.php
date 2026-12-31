@@ -22,7 +22,7 @@ use Microsoft\Kiota\Abstractions\Serialization\ParseNode;
 use Microsoft\Kiota\Abstractions\Serialization\SerializationWriter;
 
 /**
- * This type is used for provide information about a fee that is charged against an order.
+ * This type is used to provide information about a fee that is charged against an order.
 */
 class Fee implements AdditionalDataHolder, Parsable 
 {

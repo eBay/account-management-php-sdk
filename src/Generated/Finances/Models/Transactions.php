@@ -57,7 +57,7 @@ class Transactions implements AdditionalDataHolder, Parsable
     private ?string $prev = null;
     
     /**
-     * @var int|null $total This integer value is the total amount of monetary transactions in the result set based on the current input criteria. Based on the total number of monetary transactions that match the criteria, and on the <strong>limit</strong> and <strong>offset</strong> values, there may be additional pages in the results set.
+     * @var int|null $total This integer value is the total number of monetary transactions in the result set based on the current input criteria. Based on the total number of monetary transactions that match the criteria, and on the <strong>limit</strong> and <strong>offset</strong> values, there may be additional pages in the results set.
     */
     private ?int $total = null;
     
@@ -148,7 +148,7 @@ class Transactions implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the total property value. This integer value is the total amount of monetary transactions in the result set based on the current input criteria. Based on the total number of monetary transactions that match the criteria, and on the <strong>limit</strong> and <strong>offset</strong> values, there may be additional pages in the results set.
+     * Gets the total property value. This integer value is the total number of monetary transactions in the result set based on the current input criteria. Based on the total number of monetary transactions that match the criteria, and on the <strong>limit</strong> and <strong>offset</strong> values, there may be additional pages in the results set.
      * @return int|null
     */
     public function getTotal(): ?int {
@@ -227,7 +227,7 @@ class Transactions implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the total property value. This integer value is the total amount of monetary transactions in the result set based on the current input criteria. Based on the total number of monetary transactions that match the criteria, and on the <strong>limit</strong> and <strong>offset</strong> values, there may be additional pages in the results set.
+     * Sets the total property value. This integer value is the total number of monetary transactions in the result set based on the current input criteria. Based on the total number of monetary transactions that match the criteria, and on the <strong>limit</strong> and <strong>offset</strong> values, there may be additional pages in the results set.
      * @param int|null $value Value to set for the total property.
     */
     public function setTotal(?int $value): void {

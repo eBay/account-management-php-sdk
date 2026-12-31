@@ -22,7 +22,7 @@ use Microsoft\Kiota\Abstractions\Serialization\ParseNode;
 use Microsoft\Kiota\Abstractions\Serialization\SerializationWriter;
 
 /**
- * This type defines a request to update promotional shipping rule.
+ * This type defines a request to update a promotional shipping rule.
 */
 class UpdatePromotionalShippingRuleRequest implements AdditionalDataHolder, Parsable 
 {

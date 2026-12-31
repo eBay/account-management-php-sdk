@@ -22,7 +22,7 @@ use Microsoft\Kiota\Abstractions\Serialization\ParseNode;
 use Microsoft\Kiota\Abstractions\Serialization\SerializationWriter;
 
 /**
- * This container indicates whether or not the seller is opted into Business Policies. If a seller is opted into Business Policies, they must use Payment,Return, and Shipping business policies instead of individual payment, return, and shipping fields.
+ * This container indicates whether or not the seller is opted into Business Policies. If a seller is opted into Business Policies, they must use Payment, Return, and Shipping business policies instead of individual payment, return, and shipping fields.
 */
 class SellerProfilePreferencesType implements AdditionalDataHolder, Parsable 
 {

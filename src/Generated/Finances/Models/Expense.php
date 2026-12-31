@@ -22,7 +22,7 @@ use Microsoft\Kiota\Abstractions\Serialization\ParseNode;
 use Microsoft\Kiota\Abstractions\Serialization\SerializationWriter;
 
 /**
- * This type defines provides the total expenses associated with an order. Expenses represent cost components that reduce the seller's gross earnings and may include deductions such as marketplace fees, eBay shipping labels, and donations, applied during order processing.
+ * This type provides the total expenses associated with an order. Expenses represent cost components that reduce the seller's gross earnings and may include deductions such as marketplace fees, eBay shipping labels, and donations, applied during order processing.
 */
 class Expense implements AdditionalDataHolder, Parsable 
 {
@@ -52,7 +52,7 @@ class Expense implements AdditionalDataHolder, Parsable
     private ?Amount $shippingLabels = null;
     
     /**
-     * @var string|null $value This field shows the total expenses including charges and credits associated for one or more orders based on the order creation time period chosen.
+     * @var string|null $value This field shows the total expenses including charges and credits associated with one or more orders based on the order creation time period chosen.
     */
     private ?string $value = null;
     
@@ -128,7 +128,7 @@ class Expense implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the value property value. This field shows the total expenses including charges and credits associated for one or more orders based on the order creation time period chosen.
+     * Gets the value property value. This field shows the total expenses including charges and credits associated with one or more orders based on the order creation time period chosen.
      * @return string|null
     */
     public function getValue(): ?string {
@@ -189,7 +189,7 @@ class Expense implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the value property value. This field shows the total expenses including charges and credits associated for one or more orders based on the order creation time period chosen.
+     * Sets the value property value. This field shows the total expenses including charges and credits associated with one or more orders based on the order creation time period chosen.
      * @param string|null $value Value to set for the value property.
     */
     public function setValue(?string $value): void {

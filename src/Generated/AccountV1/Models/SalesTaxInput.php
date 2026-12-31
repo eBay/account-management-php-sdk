@@ -39,7 +39,7 @@ class SalesTaxInput implements AdditionalDataHolder, Parsable
     private ?string $salesTaxJurisdictionId = null;
     
     /**
-     * @var string|null $salesTaxPercentage This parameter specifies the sales tax rate for the specified <b>salesTaxJurisdictionId</b>. When applicable to an order, this sales tax rate will be applied to the sales price. The <b>shippingAndHandlingTaxed</b> value indicates whether or not sales tax is also applied to shipping and handling charges<br><br>Although it is a string, a percentage value is set here, such as <code>7.75</code>.
+     * @var string|null $salesTaxPercentage This parameter specifies the sales tax rate for the specified <b>salesTaxJurisdictionId</b>. When applicable to an order, this sales tax rate will be applied to the sales price. The <b>shippingAndHandlingTaxed</b> value indicates whether or not sales tax is also applied to shipping and handling charges.<br><br>Although it is a string, a percentage value is set here, such as <code>7.75</code>.
     */
     private ?string $salesTaxPercentage = null;
     
@@ -103,7 +103,7 @@ class SalesTaxInput implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the salesTaxPercentage property value. This parameter specifies the sales tax rate for the specified <b>salesTaxJurisdictionId</b>. When applicable to an order, this sales tax rate will be applied to the sales price. The <b>shippingAndHandlingTaxed</b> value indicates whether or not sales tax is also applied to shipping and handling charges<br><br>Although it is a string, a percentage value is set here, such as <code>7.75</code>.
+     * Gets the salesTaxPercentage property value. This parameter specifies the sales tax rate for the specified <b>salesTaxJurisdictionId</b>. When applicable to an order, this sales tax rate will be applied to the sales price. The <b>shippingAndHandlingTaxed</b> value indicates whether or not sales tax is also applied to shipping and handling charges.<br><br>Although it is a string, a percentage value is set here, such as <code>7.75</code>.
      * @return string|null
     */
     public function getSalesTaxPercentage(): ?string {
@@ -155,7 +155,7 @@ class SalesTaxInput implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the salesTaxPercentage property value. This parameter specifies the sales tax rate for the specified <b>salesTaxJurisdictionId</b>. When applicable to an order, this sales tax rate will be applied to the sales price. The <b>shippingAndHandlingTaxed</b> value indicates whether or not sales tax is also applied to shipping and handling charges<br><br>Although it is a string, a percentage value is set here, such as <code>7.75</code>.
+     * Sets the salesTaxPercentage property value. This parameter specifies the sales tax rate for the specified <b>salesTaxJurisdictionId</b>. When applicable to an order, this sales tax rate will be applied to the sales price. The <b>shippingAndHandlingTaxed</b> value indicates whether or not sales tax is also applied to shipping and handling charges.<br><br>Although it is a string, a percentage value is set here, such as <code>7.75</code>.
      * @param string|null $value Value to set for the salesTaxPercentage property.
     */
     public function setSalesTaxPercentage(?string $value): void {

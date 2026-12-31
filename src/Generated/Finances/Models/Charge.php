@@ -47,7 +47,7 @@ class Charge implements AdditionalDataHolder, Parsable
     private ?Amount $chargeNetAmount = null;
     
     /**
-     * @var string|null $inquiryId The unique identifier of an Item Not Received (INR) inquiry filed against an order. This field is only applicable and returned if the charge is related to has an INR inquiry filed against the order.
+     * @var string|null $inquiryId The unique identifier of an Item Not Received (INR) inquiry filed against an order. This field is only applicable and returned if the charge is related to an INR inquiry filed against the order.
     */
     private ?string $inquiryId = null;
     
@@ -138,7 +138,7 @@ class Charge implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the inquiryId property value. The unique identifier of an Item Not Received (INR) inquiry filed against an order. This field is only applicable and returned if the charge is related to has an INR inquiry filed against the order.
+     * Gets the inquiryId property value. The unique identifier of an Item Not Received (INR) inquiry filed against an order. This field is only applicable and returned if the charge is related to an INR inquiry filed against the order.
      * @return string|null
     */
     public function getInquiryId(): ?string {
@@ -226,7 +226,7 @@ class Charge implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the inquiryId property value. The unique identifier of an Item Not Received (INR) inquiry filed against an order. This field is only applicable and returned if the charge is related to has an INR inquiry filed against the order.
+     * Sets the inquiryId property value. The unique identifier of an Item Not Received (INR) inquiry filed against an order. This field is only applicable and returned if the charge is related to an INR inquiry filed against the order.
      * @param string|null $value Value to set for the inquiryId property.
     */
     public function setInquiryId(?string $value): void {
