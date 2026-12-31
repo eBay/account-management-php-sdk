@@ -22,7 +22,7 @@ use Microsoft\Kiota\Abstractions\Serialization\ParseNode;
 use Microsoft\Kiota\Abstractions\Serialization\SerializationWriter;
 
 /**
- * Complex type that that gets populated with a response containing a payment policy.
+ * Complex type that gets populated with a response containing a payment policy.
 */
 class SetPaymentPolicyResponse implements AdditionalDataHolder, Parsable 
 {

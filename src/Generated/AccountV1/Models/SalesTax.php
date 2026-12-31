@@ -37,12 +37,12 @@ class SalesTax implements AdditionalDataHolder, Parsable
     private ?CountryCodeEnum $countryCode = null;
     
     /**
-     * @var string|null $salesTaxJurisdictionId A unique ID that identifies the sales tax jurisdiction to which the sales tax rate applies.<br><br><span class="tablenote"><b>Note:</b> When the returned <code>countryCode</code> is <code>US</code>, the only supported return values for <code>salesTaxJurisdictionId</code> are:<ul><li><code>AS</code> (American Samoa)</li><li><code>GU</code> (Guam</li><li><code>MP</code> Northern Mariana Islands</li><li><code>PW (Palau)</li><li><code>VI</code> (US Virgin Islands)</li></ul></span>
+     * @var string|null $salesTaxJurisdictionId A unique ID that identifies the sales tax jurisdiction to which the sales tax rate applies.<br><br><span class="tablenote"><b>Note:</b> When the returned <code>countryCode</code> is <code>US</code>, the only supported return values for <code>salesTaxJurisdictionId</code> are:<ul><li><code>AS</code> (American Samoa)</li><li><code>GU</code> (Guam)</li><li><code>MP</code> (Northern Mariana Islands)</li><li><code>PW</code> (Palau)</li><li><code>VI</code> (US Virgin Islands)</li></ul></span>
     */
     private ?string $salesTaxJurisdictionId = null;
     
     /**
-     * @var string|null $salesTaxPercentage The sales tax rate that will be applied to sales price. The <b>shippingAndHandlingTaxed</b> value will indicate whether or not sales tax is also applied to shipping and handling charges<br><br>Although it is a string, a percentage value is returned here, such as <code>7.75</code>
+     * @var string|null $salesTaxPercentage The sales tax rate that will be applied to sales price. The <b>shippingAndHandlingTaxed</b> value will indicate whether or not sales tax is also applied to shipping and handling charges.<br><br>Although it is a string, a percentage value is returned here, such as <code>7.75</code>
     */
     private ?string $salesTaxPercentage = null;
     
@@ -98,7 +98,7 @@ class SalesTax implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the salesTaxJurisdictionId property value. A unique ID that identifies the sales tax jurisdiction to which the sales tax rate applies.<br><br><span class="tablenote"><b>Note:</b> When the returned <code>countryCode</code> is <code>US</code>, the only supported return values for <code>salesTaxJurisdictionId</code> are:<ul><li><code>AS</code> (American Samoa)</li><li><code>GU</code> (Guam</li><li><code>MP</code> Northern Mariana Islands</li><li><code>PW (Palau)</li><li><code>VI</code> (US Virgin Islands)</li></ul></span>
+     * Gets the salesTaxJurisdictionId property value. A unique ID that identifies the sales tax jurisdiction to which the sales tax rate applies.<br><br><span class="tablenote"><b>Note:</b> When the returned <code>countryCode</code> is <code>US</code>, the only supported return values for <code>salesTaxJurisdictionId</code> are:<ul><li><code>AS</code> (American Samoa)</li><li><code>GU</code> (Guam)</li><li><code>MP</code> (Northern Mariana Islands)</li><li><code>PW</code> (Palau)</li><li><code>VI</code> (US Virgin Islands)</li></ul></span>
      * @return string|null
     */
     public function getSalesTaxJurisdictionId(): ?string {
@@ -106,7 +106,7 @@ class SalesTax implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the salesTaxPercentage property value. The sales tax rate that will be applied to sales price. The <b>shippingAndHandlingTaxed</b> value will indicate whether or not sales tax is also applied to shipping and handling charges<br><br>Although it is a string, a percentage value is returned here, such as <code>7.75</code>
+     * Gets the salesTaxPercentage property value. The sales tax rate that will be applied to sales price. The <b>shippingAndHandlingTaxed</b> value will indicate whether or not sales tax is also applied to shipping and handling charges.<br><br>Although it is a string, a percentage value is returned here, such as <code>7.75</code>
      * @return string|null
     */
     public function getSalesTaxPercentage(): ?string {
@@ -150,7 +150,7 @@ class SalesTax implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the salesTaxJurisdictionId property value. A unique ID that identifies the sales tax jurisdiction to which the sales tax rate applies.<br><br><span class="tablenote"><b>Note:</b> When the returned <code>countryCode</code> is <code>US</code>, the only supported return values for <code>salesTaxJurisdictionId</code> are:<ul><li><code>AS</code> (American Samoa)</li><li><code>GU</code> (Guam</li><li><code>MP</code> Northern Mariana Islands</li><li><code>PW (Palau)</li><li><code>VI</code> (US Virgin Islands)</li></ul></span>
+     * Sets the salesTaxJurisdictionId property value. A unique ID that identifies the sales tax jurisdiction to which the sales tax rate applies.<br><br><span class="tablenote"><b>Note:</b> When the returned <code>countryCode</code> is <code>US</code>, the only supported return values for <code>salesTaxJurisdictionId</code> are:<ul><li><code>AS</code> (American Samoa)</li><li><code>GU</code> (Guam)</li><li><code>MP</code> (Northern Mariana Islands)</li><li><code>PW</code> (Palau)</li><li><code>VI</code> (US Virgin Islands)</li></ul></span>
      * @param string|null $value Value to set for the salesTaxJurisdictionId property.
     */
     public function setSalesTaxJurisdictionId(?string $value): void {
@@ -158,7 +158,7 @@ class SalesTax implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the salesTaxPercentage property value. The sales tax rate that will be applied to sales price. The <b>shippingAndHandlingTaxed</b> value will indicate whether or not sales tax is also applied to shipping and handling charges<br><br>Although it is a string, a percentage value is returned here, such as <code>7.75</code>
+     * Sets the salesTaxPercentage property value. The sales tax rate that will be applied to sales price. The <b>shippingAndHandlingTaxed</b> value will indicate whether or not sales tax is also applied to shipping and handling charges.<br><br>Although it is a string, a percentage value is returned here, such as <code>7.75</code>
      * @param string|null $value Value to set for the salesTaxPercentage property.
     */
     public function setSalesTaxPercentage(?string $value): void {

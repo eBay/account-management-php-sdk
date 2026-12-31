@@ -22,7 +22,7 @@ use Microsoft\Kiota\Abstractions\Serialization\ParseNode;
 use Microsoft\Kiota\Abstractions\Serialization\SerializationWriter;
 
 /**
- * This type defines the earnings details for a single order. It includes information associated with the order, such as an informatiuon about the buyer, an order summary, and an order earnings summary.
+ * This type defines the earnings details for a single order. It includes information associated with the order, such as information about the buyer, an order summary, and an order earnings summary.
 */
 class OrderEarning implements AdditionalDataHolder, Parsable 
 {

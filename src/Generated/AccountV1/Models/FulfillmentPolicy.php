@@ -52,7 +52,7 @@ class FulfillmentPolicy implements AdditionalDataHolder, Parsable
     private ?string $fulfillmentPolicyId = null;
     
     /**
-     * @var bool|null $globalShipping <span class="tablenote"><b>Note</b>: This field is only applicable for the eBay United Kingdom marketplace (<code>EBAY_GB</code>).</span><br>If returned as <code>true</code>, eBay's Global Shipping Program will be used by the seller to ship items to international locations.<br><br>eBay International Shipping is an account level setting; no field needs to be set in a Fulfillment business policy to enable eBay International Shipping. If a US seller's account is opted in to eBay International Shipping, this shipping option will be enabled automatically for all listings where international shipping is available. A US seller who is opted in to eBay International Shipping can also specify individual international shipping service options for a Fulfillment business policy.
+     * @var bool|null $globalShipping <span class="tablenote"><b>Important:</b> The Global Shipping Program (GSP) has been deprecated since November 30, 2026. This field no longer indicates an active shipping program and should be ignored. GSP was only supported for the eBay United Kingdom marketplace (<code>EBAY_GB</code>). The eBay UK marketplace now uses eBay International Shipping (eIS), which is available for eligible sellers in the US, CA, UK, and DE. eIS does not use or return a boolean field for enablement.</span>
     */
     private ?bool $globalShipping = null;
     
@@ -170,7 +170,7 @@ class FulfillmentPolicy implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the globalShipping property value. <span class="tablenote"><b>Note</b>: This field is only applicable for the eBay United Kingdom marketplace (<code>EBAY_GB</code>).</span><br>If returned as <code>true</code>, eBay's Global Shipping Program will be used by the seller to ship items to international locations.<br><br>eBay International Shipping is an account level setting; no field needs to be set in a Fulfillment business policy to enable eBay International Shipping. If a US seller's account is opted in to eBay International Shipping, this shipping option will be enabled automatically for all listings where international shipping is available. A US seller who is opted in to eBay International Shipping can also specify individual international shipping service options for a Fulfillment business policy.
+     * Gets the globalShipping property value. <span class="tablenote"><b>Important:</b> The Global Shipping Program (GSP) has been deprecated since November 30, 2026. This field no longer indicates an active shipping program and should be ignored. GSP was only supported for the eBay United Kingdom marketplace (<code>EBAY_GB</code>). The eBay UK marketplace now uses eBay International Shipping (eIS), which is available for eligible sellers in the US, CA, UK, and DE. eIS does not use or return a boolean field for enablement.</span>
      * @return bool|null
     */
     public function getGlobalShipping(): ?bool {
@@ -294,7 +294,7 @@ class FulfillmentPolicy implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the globalShipping property value. <span class="tablenote"><b>Note</b>: This field is only applicable for the eBay United Kingdom marketplace (<code>EBAY_GB</code>).</span><br>If returned as <code>true</code>, eBay's Global Shipping Program will be used by the seller to ship items to international locations.<br><br>eBay International Shipping is an account level setting; no field needs to be set in a Fulfillment business policy to enable eBay International Shipping. If a US seller's account is opted in to eBay International Shipping, this shipping option will be enabled automatically for all listings where international shipping is available. A US seller who is opted in to eBay International Shipping can also specify individual international shipping service options for a Fulfillment business policy.
+     * Sets the globalShipping property value. <span class="tablenote"><b>Important:</b> The Global Shipping Program (GSP) has been deprecated since November 30, 2026. This field no longer indicates an active shipping program and should be ignored. GSP was only supported for the eBay United Kingdom marketplace (<code>EBAY_GB</code>). The eBay UK marketplace now uses eBay International Shipping (eIS), which is available for eligible sellers in the US, CA, UK, and DE. eIS does not use or return a boolean field for enablement.</span>
      * @param bool|null $value Value to set for the globalShipping property.
     */
     public function setGlobalShipping(?bool $value): void {

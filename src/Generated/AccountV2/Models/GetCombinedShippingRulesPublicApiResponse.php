@@ -32,7 +32,7 @@ class GetCombinedShippingRulesPublicApiResponse implements AdditionalDataHolder,
     private ?array $additionalData = null;
     
     /**
-     * @var CalculatedHandlingRuleType|null $calculatedHandlingRule This container will show one or more calculated shipping rules set up for that seller on that ebay marketplace.<br><br><span class="tablenote"><b>Note:</b> This will not be returned if a calculated handling rule is not set up for that seller on that eBay marketplace
+     * @var CalculatedHandlingRuleType|null $calculatedHandlingRule This container will show one or more calculated shipping rules set up for that seller on that eBay marketplace.<br><br><span class="tablenote"><b>Note:</b> This will not be returned if a calculated handling rule is not set up for that seller on that eBay marketplace
     */
     private ?CalculatedHandlingRuleType $calculatedHandlingRule = null;
     
@@ -47,7 +47,7 @@ class GetCombinedShippingRulesPublicApiResponse implements AdditionalDataHolder,
     private ?CombinedPaymentPeriodEnum $combinedDuration = null;
     
     /**
-     * @var FlatShippingRuleType|null $flatShippingRule This container will show one or more flat shipping rules set up for that seller on that ebay marketplace.
+     * @var FlatShippingRuleType|null $flatShippingRule This container will show one or more flat shipping rules set up for that seller on that eBay marketplace.
     */
     private ?FlatShippingRuleType $flatShippingRule = null;
     
@@ -81,7 +81,7 @@ class GetCombinedShippingRulesPublicApiResponse implements AdditionalDataHolder,
     }
 
     /**
-     * Gets the calculatedHandlingRule property value. This container will show one or more calculated shipping rules set up for that seller on that ebay marketplace.<br><br><span class="tablenote"><b>Note:</b> This will not be returned if a calculated handling rule is not set up for that seller on that eBay marketplace
+     * Gets the calculatedHandlingRule property value. This container will show one or more calculated shipping rules set up for that seller on that eBay marketplace.<br><br><span class="tablenote"><b>Note:</b> This will not be returned if a calculated handling rule is not set up for that seller on that eBay marketplace
      * @return CalculatedHandlingRuleType|null
     */
     public function getCalculatedHandlingRule(): ?CalculatedHandlingRuleType {
@@ -120,7 +120,7 @@ class GetCombinedShippingRulesPublicApiResponse implements AdditionalDataHolder,
     }
 
     /**
-     * Gets the flatShippingRule property value. This container will show one or more flat shipping rules set up for that seller on that ebay marketplace.
+     * Gets the flatShippingRule property value. This container will show one or more flat shipping rules set up for that seller on that eBay marketplace.
      * @return FlatShippingRuleType|null
     */
     public function getFlatShippingRule(): ?FlatShippingRuleType {
@@ -157,7 +157,7 @@ class GetCombinedShippingRulesPublicApiResponse implements AdditionalDataHolder,
     }
 
     /**
-     * Sets the calculatedHandlingRule property value. This container will show one or more calculated shipping rules set up for that seller on that ebay marketplace.<br><br><span class="tablenote"><b>Note:</b> This will not be returned if a calculated handling rule is not set up for that seller on that eBay marketplace
+     * Sets the calculatedHandlingRule property value. This container will show one or more calculated shipping rules set up for that seller on that eBay marketplace.<br><br><span class="tablenote"><b>Note:</b> This will not be returned if a calculated handling rule is not set up for that seller on that eBay marketplace
      * @param CalculatedHandlingRuleType|null $value Value to set for the calculatedHandlingRule property.
     */
     public function setCalculatedHandlingRule(?CalculatedHandlingRuleType $value): void {
@@ -181,7 +181,7 @@ class GetCombinedShippingRulesPublicApiResponse implements AdditionalDataHolder,
     }
 
     /**
-     * Sets the flatShippingRule property value. This container will show one or more flat shipping rules set up for that seller on that ebay marketplace.
+     * Sets the flatShippingRule property value. This container will show one or more flat shipping rules set up for that seller on that eBay marketplace.
      * @param FlatShippingRuleType|null $value Value to set for the flatShippingRule property.
     */
     public function setFlatShippingRule(?FlatShippingRuleType $value): void {

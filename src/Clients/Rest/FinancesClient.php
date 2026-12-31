@@ -142,8 +142,8 @@ final class FinancesClient
             $headers["X-EBAY-C-MARKETPLACE-ID"] = $xEBAYCMARKETPLACEID;
         }
         return $this->call($accessToken, fn($api) =>
-            $api->payout()->byPayout_Id($payoutId)->get(
-                new \EBay\AccountManagement\Generated\Finances\Payout\Item\Payout_ItemRequestBuilderGetRequestConfiguration(headers: $headers)
+            $api->payout()->byPayout_id($payoutId)->get(
+                new \EBay\AccountManagement\Generated\Finances\Payout\Item\WithPayout_ItemRequestBuilderGetRequestConfiguration(headers: $headers)
             )->wait()
         );
     }
@@ -291,8 +291,8 @@ final class FinancesClient
             $headers["X-EBAY-C-MARKETPLACE-ID"] = $xEBAYCMARKETPLACEID;
         }
         return $this->call($accessToken, fn($api) =>
-            $api->transfer()->byTransfer_Id($transferId)->get(
-                new \EBay\AccountManagement\Generated\Finances\Transfer\Item\Transfer_ItemRequestBuilderGetRequestConfiguration(headers: $headers)
+            $api->transfer()->byTransfer_id($transferId)->get(
+                new \EBay\AccountManagement\Generated\Finances\Transfer\Item\WithTransfer_ItemRequestBuilderGetRequestConfiguration(headers: $headers)
             )->wait()
         );
     }

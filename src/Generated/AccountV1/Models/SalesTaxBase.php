@@ -32,7 +32,7 @@ class SalesTaxBase implements AdditionalDataHolder, Parsable
     private ?array $additionalData = null;
     
     /**
-     * @var string|null $salesTaxPercentage This field is used to set the sales tax rate for the tax jurisdiction set in the call URI. When applicable to an order, this sales tax rate will be applied to sales price. The <b>shippingAndHandlingTaxed</b> value will indicate whether or not sales tax is also applied to shipping and handling charges<br><br>Although it is a string, a percentage value is set here, such as <code>7.75</code>.
+     * @var string|null $salesTaxPercentage This field is used to set the sales tax rate for the tax jurisdiction set in the call URI. When applicable to an order, this sales tax rate will be applied to the sales price. The <b>shippingAndHandlingTaxed</b> value will indicate whether or not sales tax is also applied to shipping and handling charges.<br><br>Although it is a string, a percentage value is set here, such as <code>7.75</code>.
     */
     private ?string $salesTaxPercentage = null;
     
@@ -78,7 +78,7 @@ class SalesTaxBase implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the salesTaxPercentage property value. This field is used to set the sales tax rate for the tax jurisdiction set in the call URI. When applicable to an order, this sales tax rate will be applied to sales price. The <b>shippingAndHandlingTaxed</b> value will indicate whether or not sales tax is also applied to shipping and handling charges<br><br>Although it is a string, a percentage value is set here, such as <code>7.75</code>.
+     * Gets the salesTaxPercentage property value. This field is used to set the sales tax rate for the tax jurisdiction set in the call URI. When applicable to an order, this sales tax rate will be applied to the sales price. The <b>shippingAndHandlingTaxed</b> value will indicate whether or not sales tax is also applied to shipping and handling charges.<br><br>Although it is a string, a percentage value is set here, such as <code>7.75</code>.
      * @return string|null
     */
     public function getSalesTaxPercentage(): ?string {
@@ -112,7 +112,7 @@ class SalesTaxBase implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the salesTaxPercentage property value. This field is used to set the sales tax rate for the tax jurisdiction set in the call URI. When applicable to an order, this sales tax rate will be applied to sales price. The <b>shippingAndHandlingTaxed</b> value will indicate whether or not sales tax is also applied to shipping and handling charges<br><br>Although it is a string, a percentage value is set here, such as <code>7.75</code>.
+     * Sets the salesTaxPercentage property value. This field is used to set the sales tax rate for the tax jurisdiction set in the call URI. When applicable to an order, this sales tax rate will be applied to the sales price. The <b>shippingAndHandlingTaxed</b> value will indicate whether or not sales tax is also applied to shipping and handling charges.<br><br>Although it is a string, a percentage value is set here, such as <code>7.75</code>.
      * @param string|null $value Value to set for the salesTaxPercentage property.
     */
     public function setSalesTaxPercentage(?string $value): void {

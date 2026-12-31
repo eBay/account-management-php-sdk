@@ -42,7 +42,7 @@ class CombinedShippingRule implements AdditionalDataHolder, Parsable
     private ?string $combinedShippingRuleName = null;
     
     /**
-     * @var Amount|null $eachAdditionalAmount This containter defines the additional monetary charge applied for each extra item when multiple items are shipped together.
+     * @var Amount|null $eachAdditionalAmount This container defines the additional monetary charge applied for each extra item when multiple items are shipped together.
     */
     private ?Amount $eachAdditionalAmount = null;
     
@@ -107,7 +107,7 @@ class CombinedShippingRule implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the eachAdditionalAmount property value. This containter defines the additional monetary charge applied for each extra item when multiple items are shipped together.
+     * Gets the eachAdditionalAmount property value. This container defines the additional monetary charge applied for each extra item when multiple items are shipped together.
      * @return Amount|null
     */
     public function getEachAdditionalAmount(): ?Amount {
@@ -203,7 +203,7 @@ class CombinedShippingRule implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the eachAdditionalAmount property value. This containter defines the additional monetary charge applied for each extra item when multiple items are shipped together.
+     * Sets the eachAdditionalAmount property value. This container defines the additional monetary charge applied for each extra item when multiple items are shipped together.
      * @param Amount|null $value Value to set for the eachAdditionalAmount property.
     */
     public function setEachAdditionalAmount(?Amount $value): void {

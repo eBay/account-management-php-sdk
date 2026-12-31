@@ -46,7 +46,7 @@ class Update_promotional_shipping_ruleRequestBuilder extends BaseRequestBuilder
 
     /**
      * This method updates an existing promotional shipping rule to adjust discount thresholds, eligibility criteria, or duration for the seller.
-     * @param UpdatePromotionalShippingRuleRequest $body This type is used for updating an existing promotional combined-shipping rules.
+     * @param UpdatePromotionalShippingRuleRequest $body This type is used for updating an existing promotional combined-shipping rule.
      * @param Update_promotional_shipping_ruleRequestBuilderPostRequestConfiguration|null $requestConfiguration Configuration for the request such as headers, query parameters, and middleware options.
      * @return Promise<void|null>
      * @throws Exception
@@ -62,7 +62,7 @@ class Update_promotional_shipping_ruleRequestBuilder extends BaseRequestBuilder
 
     /**
      * This method updates an existing promotional shipping rule to adjust discount thresholds, eligibility criteria, or duration for the seller.
-     * @param UpdatePromotionalShippingRuleRequest $body This type is used for updating an existing promotional combined-shipping rules.
+     * @param UpdatePromotionalShippingRuleRequest $body This type is used for updating an existing promotional combined-shipping rule.
      * @param Update_promotional_shipping_ruleRequestBuilderPostRequestConfiguration|null $requestConfiguration Configuration for the request such as headers, query parameters, and middleware options.
      * @return RequestInformation
     */

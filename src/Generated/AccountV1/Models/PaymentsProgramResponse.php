@@ -22,7 +22,7 @@ use Microsoft\Kiota\Abstractions\Serialization\ParseNode;
 use Microsoft\Kiota\Abstractions\Serialization\SerializationWriter;
 
 /**
- * The response object containing the sellers status with regards to the specified payment program.
+ * The response object containing the seller's status with regards to the specified payment program.
 */
 class PaymentsProgramResponse implements AdditionalDataHolder, Parsable 
 {

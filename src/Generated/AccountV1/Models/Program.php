@@ -32,7 +32,7 @@ class Program implements AdditionalDataHolder, Parsable
     private ?array $additionalData = null;
     
     /**
-     * @var ProgramTypeEnum|null $programType The seller program to opt in to when part of an <b>optInToProgram</b> request, or out of when part of an  <b>optOutOfProgram</b> request. When returned in an <b>getOptedInPrograms</b> response, a separate <b>programType</b> field is returned for each seller program that the seller is opted in to.
+     * @var ProgramTypeEnum|null $programType The seller program to opt in to when part of an <b>optInToProgram</b> request, or out of when part of an  <b>optOutOfProgram</b> request. When returned in a <b>getOptedInPrograms</b> response, a separate <b>programType</b> field is returned for each seller program that the seller is opted in to.
     */
     private ?ProgramTypeEnum $programType = null;
     
@@ -72,7 +72,7 @@ class Program implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the programType property value. The seller program to opt in to when part of an <b>optInToProgram</b> request, or out of when part of an  <b>optOutOfProgram</b> request. When returned in an <b>getOptedInPrograms</b> response, a separate <b>programType</b> field is returned for each seller program that the seller is opted in to.
+     * Gets the programType property value. The seller program to opt in to when part of an <b>optInToProgram</b> request, or out of when part of an  <b>optOutOfProgram</b> request. When returned in a <b>getOptedInPrograms</b> response, a separate <b>programType</b> field is returned for each seller program that the seller is opted in to.
      * @return ProgramTypeEnum|null
     */
     public function getProgramType(): ?ProgramTypeEnum {
@@ -97,7 +97,7 @@ class Program implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the programType property value. The seller program to opt in to when part of an <b>optInToProgram</b> request, or out of when part of an  <b>optOutOfProgram</b> request. When returned in an <b>getOptedInPrograms</b> response, a separate <b>programType</b> field is returned for each seller program that the seller is opted in to.
+     * Sets the programType property value. The seller program to opt in to when part of an <b>optInToProgram</b> request, or out of when part of an  <b>optOutOfProgram</b> request. When returned in a <b>getOptedInPrograms</b> response, a separate <b>programType</b> field is returned for each seller program that the seller is opted in to.
      * @param ProgramTypeEnum|null $value Value to set for the programType property.
     */
     public function setProgramType(?ProgramTypeEnum $value): void {

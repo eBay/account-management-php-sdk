@@ -38,7 +38,7 @@ class ErrorDetailV3 implements AdditionalDataHolder, Parsable
     private ?string $category = null;
     
     /**
-     * @var string|null $domain Name of the domain ,or primary system, of the service or application where the error occurred.
+     * @var string|null $domain Name of the domain, or primary system, of the service or application where the error occurred.
     */
     private ?string $domain = null;
     
@@ -110,7 +110,7 @@ class ErrorDetailV3 implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the domain property value. Name of the domain ,or primary system, of the service or application where the error occurred.
+     * Gets the domain property value. Name of the domain, or primary system, of the service or application where the error occurred.
      * @return string|null
     */
     public function getDomain(): ?string {
@@ -240,7 +240,7 @@ class ErrorDetailV3 implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the domain property value. Name of the domain ,or primary system, of the service or application where the error occurred.
+     * Sets the domain property value. Name of the domain, or primary system, of the service or application where the error occurred.
      * @param string|null $value Value to set for the domain property.
     */
     public function setDomain(?string $value): void {

@@ -67,7 +67,7 @@ class GetUserPreferencesResponse implements AdditionalDataHolder, Parsable
     private ?bool $offerGlobalShippingProgramPreference = null;
     
     /**
-     * @var bool|null $outOfStockControlPreference This boolean field indicates whether or not the seller is opted into the Out-of-Stock feature. With this feature, a multiple quantity fixed price listing that runs out of stock will be hidden from eBay search but kept alive. Once the sellers add quantity to the listing, the listing will become active and available again.
+     * @var bool|null $outOfStockControlPreference This boolean field indicates whether or not the seller is opted into the Out-of-Stock feature. With this feature, a multiple quantity fixed price listing that runs out of stock will be hidden from eBay search but kept alive. Once the seller adds quantity to the listing, the listing will become active and available again.
     */
     private ?bool $outOfStockControlPreference = null;
     
@@ -212,7 +212,7 @@ class GetUserPreferencesResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Gets the outOfStockControlPreference property value. This boolean field indicates whether or not the seller is opted into the Out-of-Stock feature. With this feature, a multiple quantity fixed price listing that runs out of stock will be hidden from eBay search but kept alive. Once the sellers add quantity to the listing, the listing will become active and available again.
+     * Gets the outOfStockControlPreference property value. This boolean field indicates whether or not the seller is opted into the Out-of-Stock feature. With this feature, a multiple quantity fixed price listing that runs out of stock will be hidden from eBay search but kept alive. Once the seller adds quantity to the listing, the listing will become active and available again.
      * @return bool|null
     */
     public function getOutOfStockControlPreference(): ?bool {
@@ -363,7 +363,7 @@ class GetUserPreferencesResponse implements AdditionalDataHolder, Parsable
     }
 
     /**
-     * Sets the outOfStockControlPreference property value. This boolean field indicates whether or not the seller is opted into the Out-of-Stock feature. With this feature, a multiple quantity fixed price listing that runs out of stock will be hidden from eBay search but kept alive. Once the sellers add quantity to the listing, the listing will become active and available again.
+     * Sets the outOfStockControlPreference property value. This boolean field indicates whether or not the seller is opted into the Out-of-Stock feature. With this feature, a multiple quantity fixed price listing that runs out of stock will be hidden from eBay search but kept alive. Once the seller adds quantity to the listing, the listing will become active and available again.
      * @param bool|null $value Value to set for the outOfStockControlPreference property.
     */
     public function setOutOfStockControlPreference(?bool $value): void {
